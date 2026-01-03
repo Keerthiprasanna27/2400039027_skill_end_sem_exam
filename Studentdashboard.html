@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+body { 
+    margin: 0; 
+    font-family: Arial; }
+.dashboard {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  min-height: 100vh;
+}
+.sidebar {
+  background: #333;
+  color: white;
+  padding: 20px;
+}
+.content {
+  padding: 20px;
+}
+.cards {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.card {
+  background: #f2f2f2;
+  padding: 15px;
+  width: 200px;
+}
+
+@media (max-width:600px) {
+  .dashboard { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<div class="dashboard">
+  <div class="sidebar">Menu</div>
+  <div class="content">
+    <h2>Dashboard</h2>
+    <div class="cards">
+      <div class="card">Courses</div>
+      <div class="card">Marks</div>
+      <div class="card">Notifications</div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
